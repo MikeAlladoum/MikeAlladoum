@@ -1,18 +1,17 @@
-<!-- Dépôt à créer : MikeAlladoum/MikeAlladoum (public) -> ce fichier devient la page de ton profil -->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=1E3A8A&height=150&section=header&text=Mike%20Alladoum&fontSize=38&fontColor=ffffff&desc=Blockchain%20%26%20Web3%20Developer&descSize=16&descAlignY=72" width="100%" alt="Mike Alladoum – Blockchain & Web3 Developer"/>
 
-### 👋 Hi, I'm Mike
+###  Hi, I'm Mike
 
 Blockchain developer based in **Accra, Ghana 🇬🇭**, building secure and user-friendly Web3 applications with Solidity, Hardhat and Next.js.
 
-🟢 **Open to work** – contract, freelance or full-time Web3 development roles (Accra or remote)
-🔭 **Currently learning:** Rust · ERC-4626 vaults · OpenZeppelin Contracts
-📫 **Reach me:** [MikeAlladoum@gmail.com](mailto:MikeAlladoum@gmail.com) · [LinkedIn](https://linkedin.com/in/mikealladoum)
+ **Open to work** – contract, freelance or full-time Web3 development roles (Accra or remote)
+ **Currently learning:** Rust · ERC-4626 vaults · OpenZeppelin Contracts
+ **Reach me:** [MikeAlladoum@gmail.com](mailto:MikeAlladoum@gmail.com) · [LinkedIn](https://linkedin.com/in/mikealladoum)
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 **Smart contracts & blockchain**
 
@@ -34,7 +33,7 @@ Blockchain developer based in **Accra, Ghana 🇬🇭**, building secure and use
 
 ---
 
-### 🚀 Featured Projects
+###  Featured Projects
 
 | Project | What it does | Links |
 |---|---|---|
@@ -47,7 +46,7 @@ Blockchain developer based in **Accra, Ghana 🇬🇭**, building secure and use
 
 ---
 
-### 🎓 Certifications
+###  Certifications
 
 ![Hedera Certified Developer Associate](https://img.shields.io/badge/Hedera-Certified%20Developer%20Associate-1E3A8A?style=flat-square&logo=hedera&logoColor=white)
 ![Hedera Certified Foundation](https://img.shields.io/badge/Hedera-Certified%20Foundation-1E3A8A?style=flat-square&logo=hedera&logoColor=white)
