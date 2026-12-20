@@ -1,4 +1,3 @@
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=1E3A8A&height=150&section=header&text=Mike%20Alladoum&fontSize=38&fontColor=ffffff&desc=Blockchain%20%26%20Web3%20Developer&descSize=16&descAlignY=72" width="100%" alt="Mike Alladoum – Blockchain & Web3 Developer"/>
 
 ###  Hi, I'm Mike
@@ -7,11 +6,11 @@ Blockchain developer based in **Accra, Ghana 🇬🇭**, building secure and use
 
  **Open to work** – contract, freelance or full-time Web3 development roles (Accra or remote)
  **Currently learning:** Rust · ERC-4626 vaults · OpenZeppelin Contracts
- **Reach me:** [MikeAlladoum@gmail.com](mailto:MikeAlladoum@gmail.com) · [LinkedIn](https://linkedin.com/in/mikealladoum)
+ **Reach me:** [MikeAlladoum@gmail.com](mailto:MikeAlladoum@gmail.com) · [LinkedIn](https://linkedin.com/in/mikealladoum) · [Portfolio](https://porto-sage-beta.vercel.app)
 
 ---
 
-### Tech Stack
+###  Tech Stack
 
 **Smart contracts & blockchain**
 
