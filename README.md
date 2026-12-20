@@ -5,7 +5,7 @@
 Blockchain developer based in **Accra, Ghana 🇬🇭**, building secure and user-friendly Web3 applications with Solidity, Hardhat and Next.js.
 
  **Open to work** – contract, freelance or full-time Web3 development roles (Accra or remote)
- **Currently learning:** Rust · ERC-4626 vaults · OpenZeppelin Contracts
+ **Currently learning:** Rust ·  OpenZeppelin Contracts
  **Reach me:** [MikeAlladoum@gmail.com](mailto:MikeAlladoum@gmail.com) · [LinkedIn](https://linkedin.com/in/mikealladoum) · [Portfolio](https://porto-sage-beta.vercel.app)
 
 ---
