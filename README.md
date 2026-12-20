@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1E3A8A&height=150&section=header&text=Mike%20Alladoum&fontSize=38&fontColor=ffffff&desc=Blockchain%20%26%20Web3%20Developer&descSize=16&descAlignY=72" width="100%" alt="Mike Alladoum – Blockchain & Web3 Developer"/>
+
 
 ###  Hi, I'm Mike
 
